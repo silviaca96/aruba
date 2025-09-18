@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: gestore-notifiche
+
+  data:
+    mongodb:
+      host: ${MONGO_HOST:localhost}
+      port: ${MONGO_PORT:27017}
+      database: ${MONGO_DATABASE:gestore_notifiche}
+      reactive: true
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:kafka-1:9092}
+    consumer:
+      group-id: notifiche-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.ErrorHandlingDeserializer
+      properties:
+          spring.deserializer.value.delegate.class: org.springframework.kafka.support.serializer.JsonDeserializer
+          spring.json.trusted.packages: "*"
+           
+logging:
+  level:
+    root: INFO
+    it.aruba.gestore.notifiche: DEBUG
+    
+server:
+  port: ${SERVER_PORT:8083}
