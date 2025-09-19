@@ -39,4 +39,10 @@ public class ErrorResponse {
 		this.message = message;
 	}
 
+	@Override
+	public String toString() {
+		return "ErrorResponse [stato=" + stato + ", descStato=" + descStato + ", message=" + message + "]";
+	}
+	
+
 }

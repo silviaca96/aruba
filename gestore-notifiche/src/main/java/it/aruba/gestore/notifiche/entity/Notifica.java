@@ -1,7 +1,6 @@
 package it.aruba.gestore.notifiche.entity;
 
 import java.time.Instant;
-import java.time.LocalDate;
 
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;

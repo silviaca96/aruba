@@ -1,6 +1,6 @@
 package it.aruba.gestore.richieste.entity;
 
-import java.time.LocalDate;
+import java.time.Instant;
 import java.util.List;
 
 import org.springframework.data.annotation.Id;
@@ -24,8 +24,8 @@ public class Richiesta {
 	private String id;
 	private String tipologiaInvio;
 	private String stato;
-	private LocalDate dataCreazione;
-	private LocalDate dataAggiornamento;
+	private Instant dataCreazione;
+	private Instant dataAggiornamento;
 	private List<Destinataro> destinatari;
 	private List<Documento> documenti;
 

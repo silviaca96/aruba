@@ -12,11 +12,8 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class RichiestaRequest {
-	private String idRichiesta;
-	private Long destinatarioId;
 	private String tipologiaInvio;
 	private String stato;
 	private List<String> documenti;
 	private List<String> destinatari;
-
 }

@@ -9,8 +9,6 @@ spring:
       database: ${MONGO_DATABASE:gestore_richieste}
 
   kafka:
-   admin:
-      bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
    producer:
       bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
       key-serializer: org.apache.kafka.common.serialization.StringSerializer
@@ -26,12 +24,11 @@ endpoint:
     destinatari: ${ENDPOINT_GESTORE_DESTINATARI:http://localhost:8091}
 
 server:
-  port: ${SERVER_PORT:8082}
+  port: ${SERVER_PORT:8092}
 
 logging:
   level:
     root: INFO
-    org.springframework.web: INFO
     it.aruba.gestore.richieste: DEBUG
 
 
