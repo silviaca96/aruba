@@ -18,11 +18,11 @@ spring:
         dialect: org.hibernate.dialect.MySQLDialect
 
 server:
-  port: 8081
+  port: ${SERVER_PORT:8091}
 
 logging:
   level:
-    root: INFO
+    root: ERROR
     org.springframework.web: INFO
     it.aruba.gestione.destinatari: DEBUG
 
