@@ -12,7 +12,7 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Document(collection = "notiifiche")
+@Document(collection = "notifiche")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor

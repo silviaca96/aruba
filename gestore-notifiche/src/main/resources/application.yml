@@ -7,10 +7,10 @@ spring:
       host: ${MONGO_HOST:localhost}
       port: ${MONGO_PORT:27017}
       database: ${MONGO_DATABASE:gestore_notifiche}
-      reactive: true
+
   kafka:
-    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:kafka-1:9092}
     consumer:
+      bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:kafka-1:9092}
       group-id: notifiche-group
       auto-offset-reset: earliest
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
