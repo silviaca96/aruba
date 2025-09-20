@@ -1,6 +1,6 @@
 # Gestore Destinatari e Richieste 
 
-Questo progetto avvia un ambiente di microservizi basato su **Spring Boot**, **MySQL**, **MongoDB** e **Kafka**, orchestrato con Docker Compose.  
+Progetto con struttura a microservizi implementato con **Spring Boot**, **MySQL**, **MongoDB** e **Kafka**, orchestrato con Docker Compose.  
 
 ## Servizi inclusi
 
@@ -9,7 +9,7 @@ Questo progetto avvia un ambiente di microservizi basato su **Spring Boot**, **M
   - Porta esposta: `3306`
 
 
-- **Gestore Destinatari (destinatari) **
+- **Gestore Destinatari (destinatari)**
   - Microservizio Spring Boot per la gestione dei destinatari
   - Porta esposta: `8081`
   - Connessione a MySQL tramite variabili d’ambiente
@@ -37,7 +37,6 @@ Questo progetto avvia un ambiente di microservizi basato su **Spring Boot**, **M
 
 ## Avvio del progetto
 
-# Spostarsi nella cartella di ogni modulo e fare una build
 Clonare il repository e posizionarsi nella directory principale:
 
 cd core
