@@ -57,19 +57,26 @@ docker-compose up -d --build
 
 ## Test API con Postman
 
-1. Aprire Postman.  
-2. Importare la collection presente nel file `aruba-prj.postman_collection.json`  
-3. Eseguire le richieste presenti nella collection.**Nota:** Per il servizio **Gestore Notifiche** (http://localhost:8083/v1/notifiche/{idRichiesta}) è preferibile usare il browser, perché supporta i flussi reattivi.
-  3.1 Aggiungere i destinatari:     
-        -mario.rossi@example.com 
-        -luigi.bianchi@example.com
-        -giovanni.bianchi@example.com
-    3.2 Invocare l'operation Inserisci Richiesta. L'operation restituirà l'idRichiesta. Con l'idRichiesta sarà poi possibile inovocare sia l'operation per rimanere in ascolto delle notifiche sia l'operation per aggiornare lo stato di una richiesta. 
-    I valori che puo' assumere lo stato della richiesta sono
-        -0=In attesa 
-        -1=In elaborazione
-        -2=completata
-        -3=fallita
+Aprire Postman.  
+Importare la collection presente nel file `aruba-prj.postman_collection.json`.  
+Eseguire le richieste presenti nella collection.  
+
+**Nota:** Per il servizio Gestore Notifiche (`http://localhost:8083/v1/notifiche/{idRichiesta}`) è preferibile usare il browser, perché supporta i flussi reattivi.  
+
+### 3.1 Aggiungere i destinatari:
+- mario.rossi@example.com  
+- luigi.bianchi@example.com  
+- giovanni.bianchi@example.com  
+
+### 3.2 Invocare l'operation Inserisci Richiesta
+L'operation restituirà l'`idRichiesta`. Con l'`idRichiesta` sarà poi possibile invocare sia l'operation per rimanere in ascolto delle notifiche sia l'operation per aggiornare lo stato di una richiesta.  
+
+I valori che può assumere lo stato della richiesta sono:  
+- 0 = In attesa  
+- 1 = In elaborazione  
+- 2 = Completata  
+- 3 = Fallita  
+
 
 
 
