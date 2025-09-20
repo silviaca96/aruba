@@ -23,7 +23,7 @@ public class Richiesta {
 	@Id
 	private String id;
 	private String tipologiaInvio;
-	private String stato;
+	private int stato;
 	private Instant dataCreazione;
 	private Instant dataAggiornamento;
 	private List<Destinataro> destinatari;

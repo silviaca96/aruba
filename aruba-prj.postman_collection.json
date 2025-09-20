@@ -1,0 +1,430 @@
+{
+	"info": {
+		"_postman_id": "9f678ecc-2fbd-4930-9fa9-9b0f78fbd788",
+		"name": "aruba-prj",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Destinatario",
+			"item": [
+				{
+					"name": "Aggiorna Stato",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8081/v1/destinatari/stato/mario.rossi@example.com/NON_ATTIVO",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8081",
+							"path": [
+								"v1",
+								"destinatari",
+								"stato",
+								"mario.rossi@example.com",
+								"NON_ATTIVO"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Aggiorna Stato",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/v1/destinatari/stato/giovanni.bianchi@example.com/ATTIVO",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"v1",
+										"destinatari",
+										"stato",
+										"giovanni.bianchi@example.com",
+										"ATTIVO"
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 20 Sep 2025 17:59:10 GMT"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=60"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"stato\": 404,\n    \"descStato\": \"Not Found\",\n    \"message\": \"Destinario non trovato - email=[mario.rossi@example.com]\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Crea Destinatario",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"mario.rossi@example.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8081/v1/destinatari/crea",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8081",
+							"path": [
+								"v1",
+								"destinatari",
+								"crea"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Crea_Destinatario_OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"email\": \"giovanni.bianchi@example.com\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8081/v1/destinatari/crea",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"v1",
+										"destinatari",
+										"crea"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 20 Sep 2025 17:57:36 GMT"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=60"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"1\",\n    \"email\": \"giovanni.bianchi@example.com\",\n    \"attivo\": true\n}"
+						}
+					]
+				},
+				{
+					"name": "Recupera Destinatario",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8081/v1/destinatari/mario.rossi@example.com",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8081",
+							"path": [
+								"v1",
+								"destinatari",
+								"mario.rossi@example.com"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Recupera Destinatario_OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8081/v1/destinatari/giovanni.bianchi@example.com",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8081",
+									"path": [
+										"v1",
+										"destinatari",
+										"giovanni.bianchi@example.com"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Disposition",
+									"value": "inline;filename=f.txt"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 20 Sep 2025 17:57:43 GMT"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=60"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"1\",\n    \"email\": \"giovanni.bianchi@example.com\",\n    \"attivo\": true\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Richiesta",
+			"item": [
+				{
+					"name": "Inserisci Richiesta",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"destinatarioId\": 1001,\r\n  \"tipologiaInvio\": \"CERTIFICATA\",\r\n  \"stato\": \"PENDING\",\r\n  \"documenti\": [\r\n    \"contratto.pdf\",\r\n    \"allegato1.pdf\"\r\n  ],\r\n  \"destinatari\": [\r\n    \"mario.rossi@example.com\",\r\n    \"luigi.bianchi@example.com\"\r\n  ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:8082/v1/richieste/inserisciRichiesta",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"v1",
+								"richieste",
+								"inserisciRichiesta"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Inserisci_Richiesta_OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"tipologiaInvio\": \"PEC\",\r\n  \"documenti\": [\r\n    \"contratto.pdf\",\r\n    \"allegato1.pdf\"\r\n  ],\r\n  \"destinatari\": [\r\n    \"mario.rossi@example.com\",\r\n    \"luigi.bianchi@example.com\",\r\n    \"giovanni.bianchi@example.com\"\r\n  ]\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8082/v1/richieste/inserisciRichiesta",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8082",
+									"path": [
+										"v1",
+										"richieste",
+										"inserisciRichiesta"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 20 Sep 2025 18:01:55 GMT"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=60"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"409496d7-98ca-405c-a2b0-e3b5bfc41e9f\",\n    \"tipologiaInvio\": \"PEC\",\n    \"stato\": {\n        \"codice\": 0,\n        \"desc\": \"IN ATTESTA\",\n        \"statoFinale\": false\n    },\n    \"dataCreazione\": \"2025-09-20T18:01:54.263114662Z\",\n    \"dataAggiornamento\": \"2025-09-20T18:01:54.263100481Z\",\n    \"destinatari\": [\n        {\n            \"id\": \"\",\n            \"email\": \"mario.rossi@example.com\",\n            \"attivo\": false\n        },\n        {\n            \"id\": \"\",\n            \"email\": \"luigi.bianchi@example.com\",\n            \"attivo\": false\n        },\n        {\n            \"id\": \"1\",\n            \"email\": \"giovanni.bianchi@example.com\",\n            \"attivo\": true\n        }\n    ],\n    \"documenti\": [\n        {\n            \"nomeFile\": \"contratto.pdf\",\n            \"tipo\": \"pdf\",\n            \"path\": \"path\"\n        },\n        {\n            \"nomeFile\": \"allegato1.pdf\",\n            \"tipo\": \"pdf\",\n            \"path\": \"path\"\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "Recupero Richiesta",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Aggiorna Stato",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8082/v1/richieste/c851f0b0-9df5-4d6a-bdf3-77a6871346a2/stato?stato=IN_LAVORAZIONE",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"v1",
+								"richieste",
+								"c851f0b0-9df5-4d6a-bdf3-77a6871346a2",
+								"stato"
+							],
+							"query": [
+								{
+									"key": "stato",
+									"value": "IN_LAVORAZIONE"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Aggiorna_Stato_OK",
+							"originalRequest": {
+								"method": "PATCH",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:8082/v1/richieste/409496d7-98ca-405c-a2b0-e3b5bfc41e9f/stato?stato=2",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8082",
+									"path": [
+										"v1",
+										"richieste",
+										"409496d7-98ca-405c-a2b0-e3b5bfc41e9f",
+										"stato"
+									],
+									"query": [
+										{
+											"key": "stato",
+											"value": "2"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Date",
+									"value": "Sat, 20 Sep 2025 18:04:01 GMT"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=60"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"id\": \"409496d7-98ca-405c-a2b0-e3b5bfc41e9f\",\n    \"tipologiaInvio\": \"PEC\",\n    \"stato\": {\n        \"codice\": 2,\n        \"desc\": \"COMPLETATA\",\n        \"statoFinale\": true\n    },\n    \"dataCreazione\": \"2025-09-20T18:01:54.263Z\",\n    \"dataAggiornamento\": \"2025-09-20T18:04:01.189469614Z\",\n    \"destinatari\": [\n        {\n            \"id\": \"\",\n            \"email\": \"mario.rossi@example.com\",\n            \"attivo\": false\n        },\n        {\n            \"id\": \"\",\n            \"email\": \"luigi.bianchi@example.com\",\n            \"attivo\": false\n        },\n        {\n            \"id\": \"1\",\n            \"email\": \"giovanni.bianchi@example.com\",\n            \"attivo\": true\n        }\n    ],\n    \"documenti\": [\n        {\n            \"nomeFile\": \"contratto.pdf\",\n            \"tipo\": \"pdf\",\n            \"path\": \"path\"\n        },\n        {\n            \"nomeFile\": \"allegato1.pdf\",\n            \"tipo\": \"pdf\",\n            \"path\": \"path\"\n        }\n    ]\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}

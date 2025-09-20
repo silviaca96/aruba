@@ -8,7 +8,7 @@ import it.aruba.gestore.richieste.dto.RichiestaResponse;
 public interface RichiestaService {
 	
 	public ResponseEntity<RichiestaResponse> inserisciRichiesta(RichiestaRequest dto);
-	public ResponseEntity<RichiestaResponse> aggiornaStato(String idRichiesta, String nuovoStato);
+	public ResponseEntity<RichiestaResponse> aggiornaStato(String idRichiesta, int nuovoStato);
 	public ResponseEntity<RichiestaResponse> richiestaById(String idRichiesta);
 
 }

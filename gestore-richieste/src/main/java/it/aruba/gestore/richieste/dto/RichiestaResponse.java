@@ -15,7 +15,7 @@ import lombok.NoArgsConstructor;
 public class RichiestaResponse {
 	private String id;
 	private String tipologiaInvio;
-	private String stato;
+	private StatoDTO stato;
 	private Instant dataCreazione;
 	private Instant dataAggiornamento;
 	private List<DestinatarioDTO> destinatari;
@@ -30,6 +30,16 @@ public class RichiestaResponse {
 		private String email;
 		private boolean attivo;
 	}
+	
+    @Data
+    @Builder
+    @NoArgsConstructor
+    @AllArgsConstructor
+    public static class StatoDTO { 
+        private int codice;
+        private String desc;
+        private boolean isStatoFinale;
+    }
 
 	@Data
 	@Builder

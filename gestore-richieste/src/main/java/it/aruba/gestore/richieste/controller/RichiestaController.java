@@ -29,7 +29,7 @@ public class RichiestaController {
 
 	@PatchMapping("/{idRichiesta}/stato")
 	public ResponseEntity<RichiestaResponse> aggiornaStato(@PathVariable("idRichiesta") String idRichiesta,
-			@RequestParam("stato") String stato) {
+			@RequestParam("stato") int stato) {
 		return service.aggiornaStato(idRichiesta, stato);
 	}
 
