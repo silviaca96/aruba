@@ -37,21 +37,8 @@ Progetto con struttura a microservizi implementato con **Spring Boot**, **MySQL*
 
 ## Avvio del progetto
 
-Clonare il repository e posizionarsi nella directory principale:
-
-cd core
-./mvnw clean install
-
-cd ../gestore-destinatari
-./mvnw clean install
-
-cd ../gestore-richieste
-./mvnw clean install
-
-cd ../gestore-notifiche
-./mvnw clean install
-
-posizionarsi nella directory principale (dove si trova il docker-compose.yml) e lanciare il seguente comando:
+Clonare il repository ed effettuare una clean install di tutti i moduli a partire dal modulo core.
+Posizionarsi nella directory principale (dove si trova il docker-compose.yml) e lanciare il seguente comando:
 
 docker-compose up -d --build
 
